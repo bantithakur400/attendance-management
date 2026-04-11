@@ -1,0 +1,192 @@
+body{
+    background-color:white;
+}
+header{
+    background-color: green;
+    color: white;
+    text-align: center;
+    font-style: italic;
+    padding: 8px 0;
+    
+
+}
+.center{
+    display: flex;
+    justify-content:space-between;
+    text-align: center;
+    gap: 5px;
+    padding-left: 450px;
+    margin: 20px;
+
+}
+.center h2{
+    margin: 0;
+    font-size: 40px;
+
+}
+/* .black-btn{
+    background-color: #ffc107;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    padding: 8px 15px; */
+/* } */
+.logout-btn{
+      background-color: #007bff;
+      color: white;
+      width: 10%;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    padding: 9px 15px;
+}
+.logout-btn:hover{
+    background-color: #0056b3;
+}
+.record{
+    display: flex;
+    justify-content:space-between;
+    text-align: center;
+    gap: 4px;
+    padding-left: 450px;
+    padding-right: 100px;
+    margin: 20px;
+    border: 1px solid whitesmoke;
+    box-sizing: border-box;
+
+}
+.record h3{
+
+    margin: 0;
+    font-size: 30px;
+}
+.roco{
+       background-color:green;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    padding: 8px 15px; 
+    color: beige;
+}
+.roco:hover{
+    background-color: darkgreen;
+}
+.stu
+{
+    width: 100%;
+}
+.stu{
+    display: flex;
+    gap:7px ;
+}
+input[type="text"]{
+    width: 60%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid wheat;
+    box-sizing: border-box;
+
+    
+
+}
+input[type="text1"]{
+    width: 30%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid wheat;
+    box-sizing: border-box;
+
+}
+.value{
+    display: flex;
+    gap: 4px;
+}
+select[name="course"]{
+    width: 30%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid wheat;
+    box-sizing: border-box;
+
+
+}
+select[name="semester"]{
+    width: 30%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid wheat;
+    box-sizing: border-box;
+
+}
+select[name="branch"]{
+    width: 30%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid wheat;
+    box-sizing: border-box;
+
+}
+.cu button{
+    width: 30%;
+    background-color: green;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    justify-content: center;
+    margin: 0 auto;
+    display: flex;
+}
+.container{
+    width: 90%;
+    margin:  40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow:0 8px 20px rgba(0, 0,0,0, 2) ;
+
+
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+
+}
+td{
+    padding: 10px;
+    text-align: center;
+
+}
+th{
+    background:#4caf50;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+    
+
+}
+tr{
+    border-bottom: 1px solid #ddd;
+}
+tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+tr:hover{
+    background: #f1f1f1;
+    transform: scale(1.01);
+    transition: 0.2s;
+}
+
+
+.date{
+    text-align: center;
+    font-size: 30px;
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="{{url_for('static',filename='styleee.css')}}">
+</head>
+<body>
+<header>
+    <h1>Attendance Management System</h1>
+</header>
+<div class="center">
+    <!-- <button class="black-btn">Back</button> -->
+<h2>Welcome {{session['result']}}</h2>
+<button class="logout-btn">Logout</button>
+</div>
+<div class="record">
+<h3>Add Student</h3>
+<a href="{{url_for('record')}}">
+<button class="roco"> check record</button></a>
+</div>
+
+<form action="/add_student" method="POST">
+    <div class="stu">
+<input type="text" name="name" placeholder="Name" required>
+<input type="text1" name="roll" placeholder="Roll No" required>
+</div>
+<div class="value">
+<select name="course" >
+<option value=""> Select COURSE</option>
+<option value="BCA"> BCA</option>
+<option value="B TECH"> B TECH</option>
+<option value="B ECOM"> B ECOM</option>
+<option value="BSC"> BSC</option>
+
+
+</select>
+<!-- <input type="text" name="course" placeholder="Course" required> -->
+<!-- <input type="text" name="semester" placeholder="Semester" required> -->
+<select name="semester" >
+<option value="">Select Semester</option>
+<option value="1"> 1</option>
+<option value="2"> 2</option>
+<option value="3"> 3</option>
+<option value="4"> 4</option>
+<option value="5"> 5</option>
+<option value="6"> 6</option>
+<option value="7"> 7</option>
+<option value="8"> 8</option>
+</select>
+
+<!-- <input type="text" name="branch" placeholder="Branch" required> -->
+<select name="branch" >
+    <option value="">Select Branch</option>
+<option value="CSE"> CSE</option>
+<option value="IT"> IT</option>
+<option value="BE"> BE</option>
+<option value="AGRICULTURE"> AGRICULTURE</option>
+<option value="BIOLOGY"> BIOLOGY</option>
+
+
+</select>
+</div>
+<div class="cu">
+<button type="submit">Add</button>
+</div>
+</form>
+<div class="containr">
+
+<h3>Student List</h3>
+
+<!-- <form action="/mark_Attendance" method="POST"> -->
+    <div class="date">
+Mark Attendance: <input type="date" name="date" required><br><br>
+</div>
+
+<table border="1">
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Roll</th>
+<th>Course</th>
+<th>Semester</th>
+<th>Branch</th>
+<th>Attendance</th>
+</tr>
+
+{% for s in students %}
+<tr>
+<td>{{s[0]}}</td>
+<td>{{s[1]}}</td>
+<td>{{s[2]}}</td>
+<td>{{s[3]}}</td>
+<td>{{s[4]}}</td>
+<td>{{s[5]}}</td>
+
+
+
+<td>
+    
+<form action="/mark_Attendance" method="POST">
+<input type="hidden" name="student_id" value="{{s[0]}}">
+<!-- <input type="hidden" name="id" value="{{s[0]}}"> -->
+<input type="hidden" name="date" value="{{date}}">
+<button type="submit" name="status" value="Present">P</button>
+<button type="submit" name="status" value="Absent">A</button>
+</form>
+</td>
+</tr>
+{% endfor %}
+</div>
+</div>
+</table>
+
+<!-- </form> -->
+<script src="{{url_for('static',filename='BANTI.JS')}}"></script>
+
+</body>
+</html>

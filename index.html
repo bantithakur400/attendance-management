@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+
+<body>
+ <header>
+       <h1> Attendance Management
+    </h1>
+ </header>
+
+ <div class="container">    
+     <h2> <img src="{{url_for('static',filename='csd.png')}}" alt="">Rajiv Academy Technology And Management</h2>
+<div class="content">
+     <div class="image">
+        <img src="{{url_for('static',filename='ratm.webp')}}" alt="">
+     </div>
+
+     <div class="login-box">
+    <div class="icon">
+        <span> <img src="{{url_for('static',filename='download.jpg')}}" alt=""></span>
+    </div>
+   
+    <form action="/login" method="POST">
+        <input type="text" name="username" placeholder="username" required><br><br>
+        <input type="Password" name ="Password" placeholder="Password" required><br><br>
+        <button type="submit">login</button>
+        <p class="link">Forget Password <a href="#"> Click here</a>
+            <p class="link"> New Registration<a href="/register_user">  register_user</a></p>
+        
+    </div>
+    </div>
+    </div>
+     </form>
+    
+</body>
+</html>
